@@ -3,8 +3,8 @@
   "version": "0.9.0",
   "description": "JiraShot create jira ticket along with screenshot",
   "scripts": {
-    "dev": "node scripts/dev",
-    "build": "node scripts/build",
+    "dev": "node init && node scripts/dev",
+    "build": "node init && node scripts/build",
     "compress": "node scripts/compress",
     "compress-keygen": "crx keygen",
     "clean": "rimraf build/ dev/ *.zip *.crx",
